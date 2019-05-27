@@ -1,1 +1,2 @@
 * [Kriterium 1](https://github.com/scaluso/M300-Services/wiki/Kriterium-1)
+* [Kriterium 2](https://github.com/scaluso/M300-Services/wiki/Kriterium-2)
