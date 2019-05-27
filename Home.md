@@ -1,1 +1,1 @@
-Welcome to the M300-Services wiki!
+* [Kriterium 1](https://github.com/scaluso/M300-Services/wiki/Kriterium-1)
